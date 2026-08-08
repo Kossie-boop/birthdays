@@ -36,22 +36,29 @@
     box-sizing: border-box;
 }
 
-
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 20px;
+    scrollbar-width: none;
 }
 
+html::-webkit-scrollbar {
+    display: none;
+}
 
 body {
-    min-height: 100vh;
-    overflow-x: hidden;
+    min-height: 100%;
+    overflow-x: clip;
+    scrollbar-width: none;
     background: var(--purple-950);
     color: var(--cream);
     font-family: var(--sans);
     line-height: 1.6;
 }
 
+body::-webkit-scrollbar {
+    display: none;
+}
 
 body.modal-open {
     overflow: hidden;
@@ -265,15 +272,11 @@ main {
 
 .section {
     position: relative;
-
-    width: min(100%, var(--max-width));
-
+    width: 100%;
+    max-width: var(--max-width);
     margin-inline: auto;
-
-    padding:
-        140px 32px;
+    padding: 140px 32px;
 }
-
 
 .section-heading {
     max-width: 780px;
