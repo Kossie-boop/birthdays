@@ -1,359 +1,285 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#160d20">
-    <meta name="description" content="A royal birthday appreciation experience.">
-
-    <title>Birthday Wish website</title>
-
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <!-- =========================================================
-         CONTINUOUS BACKGROUND VIDEO
-         Replace assets/background.mp4 with your own video.
-         This layer never changes during interactions.
-    ========================================================== -->
-    <div class="background-layer" aria-hidden="true">
-        <video
-            id="backgroundVideo"
-            class="background-video"
-            autoplay
-            muted
-            loop
-            playsinline
-            preload="metadata"
-        >
-            <source src="./videos/first.mp4" type="video/mp4">
-        </video>
-
-        <div class="background-overlay"></div>
-        <div class="background-vignette"></div>
-    </div>
-
-
-    <!-- Decorative floating particles -->
-    <div class="ambient-particles" aria-hidden="true">
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-    </div>
-
-
-    <!-- =========================================================
-         MAIN WEBSITE
-    ========================================================== -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff4f7" />
+    <meta
+      name="description"
+      content="A celebration of a remarkable achievement — First Class SRN Graduate."
+    />
+    <title>Her Moment to Shine | First Class SRN Graduate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <header class="nav">
+      <a href="#home" class="wordmark"><span>✦</span> slide through </a>
+      <div class="nav-right">
+        <span class="made-note">a celebration of excellence</span
+        ><button class="music-toggle" id="musicToggle">
+          ♫ <span id="musicLabel">Music off</span>
+        </button>
+      </div>
+    </header>
     <main>
-
-        <!-- ========================= HERO ========================= -->
-        <section class="hero section" id="home">
-
-            <div class="hero-decoration hero-decoration-left" aria-hidden="true">
-                <span></span>
-                <span></span>
-            </div>
-
-            <div class="hero-decoration hero-decoration-right" aria-hidden="true">
-                <span></span>
-                <span></span>
-            </div>
-
-            <div class="hero-content reveal">
-
-                <div class="royal-label">
-                    <span class="label-line"></span>
-                    <span>HADIA 3</span>
-                    <span class="label-line"></span>
-                </div>
-
-                <div class="crown-symbol" aria-hidden="true">♕</div>
-
-                <p class="hero-eyebrow">A Celebration of a Beautiful Soul</p>
-
-                <!-- CHANGE NAME HERE -->
-                <h1>
-                    Happy Birthday,
-                    <span class="gold-text">HADIATU</span>
-                </h1>
-
-                <div class="age-display">
-                    <span class="age-number">18</span>
-                    <span class="age-text">
-                        Years of<br>
-                        Grace &amp; Baraka
-                    </span>
-                </div>
-
-                <p class="hero-description">
-                    Today, the world pauses for a moment to celebrate
-                    someone truly extraordinary. This little corner of
-                    the universe was created especially for you.
-                </p>
-
-                <a href="#letter" class="royal-button">
-                    <span>Enter the Celebration</span>
-                    <span class="button-arrow">↓</span>
-                </a>
-
-            </div>
-
-
-            <!-- Portrait -->
-            <div class="portrait-wrapper reveal reveal-delay-2">
-
-                <div class="portrait-frame">
-                    <div class="portrait-corner top-left"></div>
-                    <div class="portrait-corner top-right"></div>
-                    <div class="portrait-corner bottom-left"></div>
-                    <div class="portrait-corner bottom-right"></div>
-
-                    <!-- CHANGE PORTRAIT HERE -->
-                    <img
-                        src="./images/portrait.jpg"
-                        alt="Portrait of hadiatu"
-                        class="portrait-image"
-                    >
-
-                    <div class="portrait-glow"></div>
-                </div>
-
-                <div class="portrait-caption">
-                    <span>✦</span>
-                    <span>Her Special Day</span>
-                    <span>✦</span>
-                </div>
-
-            </div>
-
-
-
-        </section>
-
-
-<div class="section-heading reveal">
-
-
-<p class="section-kicker">A Letter From The Heart</p>
-
-<h2>
-    Words Written
-    <span class="gold-text">For You</span>
-</h2>
-
-<div class="heading-ornament">
-    <span></span>
-    <b>✦</b>
-    <span></span>
-</div>
-
-
-</div>
-
-<article class="glass-card letter-card reveal reveal-delay-1">
-
-<div class="letter-seal" aria-hidden="true">HVW</div>
-
-<div class="letter-top">
-    <span>NURSE HADIA 1</span>
-    <span>13 · 11 · 2026</span>
-</div>
-
-<div class="letter-content">
-
-    <p class="letter-greeting">Dear Hadiatu,</p>
-
-    <p>
-        Alhamdulillah, another beautiful year of your life has
-        arrived. I’m grateful that Allah allowed our paths to cross
-        and gave me the privilege of knowing someone like you.
-    </p>
-
-    <p>
-        There is something about your character, your smile, and
-        the way you carry yourself that is difficult to explain.
-    
-    </p>
-
-    <p>
-        My sincere du'a is that Allah fills this new chapter with
-        barakah, peace, good health, and everything that is خير for
-        you. May He answer the prayers you keep quietly in your
-        heart and guide you toward what is meant for you.
-    </p>
-
-    <p>As you turned adult today, may you develop the courage, confidence to archieve your dreams.
-        
-    </p>
-  
-
-    <p>
-        You are deeply appreciated, genuinely admired, and cared
-        for more than these few words could explain.
-    </p>
-
-    <div class="letter-divider">
-        <span></span>
-    
-        <span></span>
-    </div>
-
-    <p class="letter-closing">
-        May Allah bless your new age with barakah, protect you,
-        answer your duas, and make the years ahead even more
-        beautiful than the ones behind you.
-    </p>
-
-            <p class="signature">
-                With sincere prayers,<br>
-                <strong>Someone who cares for you a little more than he says</strong><br>
-                
+      <section class="hero" id="home">
+        <video
+          class="hero-video"
+          id="heroVideo"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=85"
+          aria-hidden="true"
+        >
+          <source
+            src="./assets/video/background_video.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="hero-fallback"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-inner">
+          <p class="eyebrow">
+            <span></span> A MILESTONE WORTH CELEBRATING <span></span>
+          </p>
+          <p class="script-intro">For the graduate</p>
+          <h1>She believed. She worked.<br />She <em>achieved.</em></h1>
+          <p class="hero-sub">
+            A beautiful celebration of your hard work, your resilience, the future you worked hard for.
+          </p>
+          <button class="button button-light" id="beginButton">
+            Celebrate this moment <b>♡</b>
+          </button>
+          <div class="hero-bottom">
+            <span>TAKE YOUR TIME</span><span class="down">↓</span
+            ><span>MADE TO HONOUR YOUR ACHIEVEMENT</span>
+          </div>
+        </div>
+        <div class="hero-seal">FIRST CLASS<br /><b>SRN</b><span>✦</span></div>
+        <div class="video-status" id="videoStatus" aria-live="polite">
+          Loading graduation video…
+        </div>
+      </section>
+      <section class="intro section" id="surprise">
+        <div class="section-label">
+          <span>01</span><i></i> THE JOURNEY TO THIS MOMENT
+        </div>
+        <div class="intro-grid">
+          <div class="intro-copy reveal">
+            <p class="overline">A milestone earned, not given</p>
+            <h2>Before the next chapter,<br /><em>celebrate this.</em></h2>
+            <p class="body-copy">
+              Every late night, every lesson, every challenge, and every step
+              brought you here. Today, we celebrate the result of your
+              dedication. You did it!
             </p>
-
-
-
-                    <div class="letter-divider">
-                        <span></span>
-                        <b>♕</b>
-                        <span></span>
-                    </div>
-
-                  
-
-                   
-
-                </div>
-
-            </article>
-
-        </section>
-
-
-        <!-- ========================= SPECIAL WISHES ========================= -->
-        <section class="section wishes-section" id="wishes">
-
-            <div class="section-heading reveal">
-
-                <p class="section-kicker">VICTORIA'S Collection</p>
-
-                <h2>
-                    Wishes From
-                    <span class="gold-text">Kossie</span>
-                </h2>
-
-                <p class="section-description">
-                    Six little treasures, each carrying a message created
-                    especially for your new chapter.
-                </p>
-
+            <p class="soft-note">
+              A proud moment. A well-earned achievement. A future full of
+              possibility.
+            </p>
+          </div>
+          <div class="envelope-stage reveal">
+            <button
+              class="envelope"
+              id="envelope"
+              aria-label="Open your letter"
+            >
+              <span class="envelope-shadow"></span
+              ><span class="envelope-back"></span
+              ><span class="letter-peek"><span>For you</span><b>♡</b></span
+              ><span class="envelope-front"></span
+              ><span class="envelope-flap"></span><span class="seal">♡</span>
+            </button>
+            <p class="envelope-hint" id="envelopeHint">
+              TAP TO OPEN YOUR CONGRATULATIONS
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="letter-section section" id="letter">
+        <div class="section-label">
+          <span>02</span><i></i> A LETTER OF CONGRATULATIONS
+        </div>
+        <div class="letter-paper reveal">
+          <div class="paper-decoration">✿</div>
+          <div class="paper-top">
+            <span>FOR THE GRADUATE</span><span>♡</span><span>WITH PRIDE</span>
+          </div>
+          <p class="letter-hello">
+            Hey <span id="recipientName">Nurse Alim-Dija</span>,
+          </p>
+          <div class="letter-content">
+            <p>
+              Congratulations on this incredible achievement! Earning a First
+              Class in SRN is no small thing. It reflects your discipline,
+              commitment, and the determination you carried through every
+              demanding step.
+            </p>
+            <p>
+              You turned effort into excellence and a goal into reality. You
+              should be proud of the person you have become and the work it took
+              to reach this milestone.
+            </p>
+            <p>
+              May this achievement open doors to meaningful opportunities,
+              rewarding experiences, and a career in which your knowledge and
+              compassion make a difference. This is not the end of the journey;
+              it is the beginning of an exciting new chapter.
+            </p>
+            <p>
+              Keep believing in yourself. The world needs skilled, thoughtful,
+              and dedicated professionals like you.
+            </p>
+          </div>
+          <p class="letter-sign">
+            With heartfelt congratulations, <br><span>Kossie ✦</span>
+          </p>
+          <div class="paper-bottom">A LITTLE NOTE FOR A BIG ACHIEVEMENT</div>
+        </div>
+      </section>
+      <section class="gallery-section section" id="memories">
+        <div class="section-label">
+          <span>03</span><i></i> THE JOURNEY BEHIND THE SUCCESS
+        </div>
+        <div class="gallery-heading reveal">
+          <div>
+            <p class="overline">Every step brought you here</p>
+            <h2>A journey worth<br /><em>remembering.</em></h2>
+          </div>
+          <p class="gallery-caption">
+            From the first day of the journey to the moment you earned your
+            Degree — every chapter matters.
+          </p>
+        </div>
+        <div class="gallery">
+          <button class="photo-card photo-tall reveal" data-photo="0">
+            <img
+              src="./assets/pictures/main.jpg"
+              alt="Graduates celebrating together"
+            /><span class="photo-caption">The day you worked towards</span
+            ><span class="photo-plus">↗</span>
+          </button>
+          <button class="photo-card photo-wide reveal" data-photo="1">
+            <img
+              src="./assets/pictures/img 1.jpg"
+              alt="Graduation cap in the air"
+            /><span class="photo-caption">A moment of pure achievement</span
+            ><span class="photo-plus">↗</span>
+          </button>
+          <button class="photo-card reveal" data-photo="2">
+            <img
+              src="./assets/pictures/img2.jpg"
+              alt="Students celebrating their academic journey"
+            /><span class="photo-caption"
+              >The confirmation day</span
+            ><span class="photo-plus">↗</span>
+          </button>
+        </div>
+        <p class="gallery-footnote">
+          Replace these sample images with her real graduation photos for a
+          truly personal celebration.
+        </p>
+      </section>
+      <section class="reasons-section section">
+        <div class="section-label">
+          <span>04</span><i></i> WHAT THIS ACHIEVEMENT SAYS ABOUT YOU
+        </div>
+        <div class="reasons-title reveal">
+          <p class="overline">More than a certificate</p>
+          <h2>You earned every bit<br /><em>of this moment.</em></h2>
+        </div>
+        <div class="reason-list">
+          <article class="reason reveal">
+            <span class="reason-icon">✧</span>
+            <div>
+              <h3>Your dedication</h3>
+              <p>
+                You kept showing up, learning, and giving your best even when it
+                was challenging.
+              </p>
             </div>
-
-
-            <div class="wish-stage reveal reveal-delay-1">
-
-                <div class="crown-glow" aria-hidden="true"></div>
-
-                <button
-                    class="main-crown"
-                    id="crownButton"
-                    aria-label="Reveal a royal birthday wish"
-                    type="button"
-                >
-                    <span class="crown-icon">♕</span>
-                    <span class="crown-label">Open A Wish</span>
-                </button>
-
-                <div class="wish-message" id="wishMessage" aria-live="polite">
-                    <span class="message-small">THE CROWN WHISPERS</span>
-                    <p id="wishText">
-                        Click the crown and receive a little piece of magic.
-                    </p>
-                </div>
-
+            <span class="reason-no">01</span>
+          </article>
+          <article class="reason reveal">
+            <span class="reason-icon">♡</span>
+            <div>
+              <h3>Your resilience</h3>
+              <p>
+                You kept going through demanding days and proved what
+                determination can do.
+              </p>
             </div>
-
-
-            <div class="jewel-grid">
-
-                <button
-                    class="jewel-card reveal"
-                    type="button"
-                    data-wish="May every door you knock on this year open into something greater than you imagined."
-                >
-                    <span class="jewel-icon">◆</span>
-                    <span class="jewel-name">Destiny</span>
-                    <span class="jewel-hint">Tap to reveal</span>
-                </button>
-
-                <button
-                    class="jewel-card reveal reveal-delay-1"
-                    type="button"
-                    data-wish="May your confidence become louder than every doubt that ever tried to convince you that you were not enough."
-                >
-                    <span class="jewel-icon">◇</span>
-                    <span class="jewel-name">Courage</span>
-                    <span class="jewel-hint">Tap to reveal</span>
-                </button>
-
-                <button
-                    class="jewel-card reveal reveal-delay-2"
-                    type="button"
-                    data-wish="May the people around you always remind you how valuable, loved, and irreplaceable you are."
-                >
-                    <span class="jewel-icon">◆</span>
-                    <span class="jewel-name">Love</span>
-                    <span class="jewel-hint">Tap to reveal</span>
-                </button>
-
-                <button
-                    class="jewel-card reveal reveal-delay-3"
-                    type="button"
-                    data-wish="May you collect moments that become stories you will still smile about years from now."
-                >
-                    <span class="jewel-icon">◇</span>
-                    <span class="jewel-name">Memories</span>
-                    <span class="jewel-hint">Tap to reveal</span>
-                </button>
-
-                <button
-                    class="jewel-card reveal reveal-delay-4"
-                    type="button"
-                    data-wish="May this year surprise you with opportunities you never knew were waiting for you."
-                >
-                    <span class="jewel-icon">◆</span>
-                    <span class="jewel-name">Opportunity</span>
-                    <span class="jewel-hint">Tap to reveal</span>
-                </button>
-
-                <button
-                    class="jewel-card reveal reveal-delay-5"
-                    type="button"
-                    data-wish="May you never lose the beautiful person you are while becoming the extraordinary person you are destined to be."
-                >
-                    <span class="jewel-icon">◇</span>
-                    <span class="jewel-name">Becoming</span>
-                    <span class="jewel-hint">Tap to reveal</span>
-                </button>
-
+            <span class="reason-no">02</span>
+          </article>
+          <article class="reason reveal">
+            <span class="reason-icon">☼</span>
+            <div>
+              <h3>Your bright future</h3>
+              <p>
+                This First Class achievement is a strong beginning. May the
+                opportunities ahead be extraordinary.
+              </p>
             </div>
-
-        </section>
-
-
-      
-
-      
-
-
+            <span class="reason-no">03</span>
+          </article>
+        </div>
+      </section>
+      <section class="final-section section" id="final">
+        <div class="final-stars">✧　·　♡　·　✧</div>
+        <div class="final-heart reveal">♡</div>
+        <p class="overline">A NEW CHAPTER BEGINS</p>
+        <h2>The future is<br /><em>yours to shape.</em></h2>
+        <p class="final-copy">
+          May you always remember this feeling: the pride of achieving something
+          you worked so hard for.
+        </p>
+        <button class="button button-rose" id="finalButton">
+          Reveal your final surprise <span>✧</span>
+        </button>
+        <div class="final-message" id="finalMessage" aria-live="polite">
+          <span class="final-message-heart">♡</span>
+          <p>If this moment could say one thing, it would be this:</p>
+          <strong
+            >You dreamed it, worked for it, and achieved it. The first Koroma grandchild to earn a title before your name—
+            what an accomplishment!</strong
+          ><span class="signature"
+            >Your next chapter starts now. Keep shining! ✦</span
+          >
+        </div>
+        <p class="final-small">
+          A MOMENT OF PRIDE. A LIFETIME OF POSSIBILITIES.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <span>made to celebrate you</span><b>✦</b
+      ><span></span>
+    </footer>
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close image"
+      >
+        ×</button
+      ><img id="lightboxImage" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+    <audio id="backgroundMusic" loop preload="none">
+      <source src="./assets/music/kuchi.mp3" type="audio/mpeg" />
+    </audio>
     <script src="script.js"></script>
-
-</body>
+  </body>
 </html>
